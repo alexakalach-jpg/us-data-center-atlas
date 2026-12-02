@@ -1,0 +1,80 @@
+State,Type,Actions
+Alabama,Moratorium,10
+Alabama,Zoning,1
+Alaska,Zoning,1
+Arizona,Zoning,8
+Arkansas,Moratorium,5
+California,Ban,1
+California,Moratorium,10
+Colorado,Moratorium,8
+Connecticut,Ban,1
+Connecticut,Moratorium,2
+Florida,Ban,1
+Florida,Moratorium,13
+Florida,Other,1
+Florida,Zoning,1
+Georgia,Ban,1
+Georgia,Moratorium,14
+Georgia,Other,1
+Georgia,Zoning,5
+Idaho,Moratorium,2
+Illinois,Moratorium,7
+Illinois,Other,1
+Illinois,Zoning,14
+Indiana,Ban,2
+Indiana,Moratorium,16
+Indiana,Zoning,1
+Iowa,Moratorium,6
+Kansas,Moratorium,17
+Kentucky,Moratorium,12
+Louisiana,Moratorium,1
+Maine,Moratorium,7
+Maryland,Ban,1
+Maryland,Moratorium,8
+Maryland,Zoning,1
+Massachusetts,Moratorium,4
+Michigan,Ban,1
+Michigan,Moratorium,26
+Michigan,Zoning,4
+Minnesota,Moratorium,5
+Minnesota,Zoning,4
+Mississippi,Moratorium,1
+Missouri,Ban,1
+Missouri,Moratorium,8
+Montana,Moratorium,1
+Nebraska,Moratorium,2
+Nevada,Ban,1
+Nevada,Moratorium,1
+New Hampshire,Moratorium,1
+New Jersey,Ban,4
+New Jersey,Moratorium,1
+New Mexico,Moratorium,3
+New York,Moratorium,11
+New York,Zoning,1
+North Carolina,Moratorium,25
+North Carolina,Zoning,7
+North Dakota,Moratorium,1
+Ohio,Ban,2
+Ohio,Moratorium,23
+Ohio,Other,2
+Ohio,Zoning,4
+Oklahoma,Moratorium,9
+Oregon,Moratorium,4
+Pennsylvania,Moratorium,11
+Rhode Island,Moratorium,1
+South Carolina,Moratorium,8
+South Carolina,Other,3
+South Carolina,Zoning,2
+South Dakota,Moratorium,2
+Tennessee,Moratorium,20
+Texas,Ban,2
+Texas,Moratorium,2
+Utah,Moratorium,7
+Vermont,Moratorium,1
+Virginia,Ban,2
+Virginia,Moratorium,1
+Virginia,Other,1
+Virginia,Zoning,23
+Washington,Moratorium,17
+Wisconsin,Moratorium,28
+Wisconsin,Zoning,1
